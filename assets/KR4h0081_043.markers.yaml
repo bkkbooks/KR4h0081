@@ -24,6 +24,7 @@ markers:
   - {type: indent, offset: 2, content: 　　, id: KR4h0081_krp_043-bkkind2}
   - {type: variant, offset: 5, length: 1, content: 録, WYG: 錄}
   - {type: punctuation, offset: 6, content: (, id: KR4h0081_krp_043-bkkpn1}
+  - {type: voice, offset: 6, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 9, content: /, id: KR4h0081_krp_043-bkkpn2}
   - {type: punctuation, offset: 11, content: ), id: KR4h0081_krp_043-bkkpn3}
   - {type: substitution, offset: 11, original: 呉, replacement: 吳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19438}}
@@ -994,6 +995,7 @@ markers:
   - {type: substitution, offset: 2791, original: 叙, replacement: 敘, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16962}}
   - {type: variant, offset: 2792, length: 1, content: 録, WYG: 錄}
   - {type: punctuation, offset: 2793, content: (, id: KR4h0081_krp_043-bkkpn4}
+  - {type: voice, offset: 2793, length: 10, name: note, id: n2}
   - {type: punctuation, offset: 2798, content: /, id: KR4h0081_krp_043-bkkpn5}
   - {type: punctuation, offset: 2803, content: ), id: KR4h0081_krp_043-bkkpn6}
   - {type: variant, offset: 2803, length: 2, content: 呉澂, WYG: ''}
@@ -3282,4 +3284,4 @@ markers:
 
       ', id: KR4h0081_krp_043-bkkkrnewl571}
   back: []
-hash: sha256:5d5714ae808e0ced1846cdde20ba7edb245c6c8a684d539443d6bb1c082d6613
+hash: sha256:750dd3949a938231d7eef1c8e4055fddc64ac4588456a47fa768125aaf464b8e

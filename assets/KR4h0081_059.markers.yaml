@@ -78,6 +78,7 @@ markers:
   - {type: substitution, offset: 131, original: 聦, replacement: 聰, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19612}}
   - {type: punctuation, offset: 138, content: (, id: KR4h0081_krp_059-bkkpn1}
   - {type: variant, offset: 138, length: 1, content: 即, WYG: 卿}
+  - {type: voice, offset: 138, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 139, content: ), id: KR4h0081_krp_059-bkkpn2}
   - {type: variant, offset: 139, length: 1, content: 爲, WYG: 為}
   - {type: substitution, offset: 139, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
@@ -3578,4 +3579,4 @@ markers:
 
       ', id: KR4h0081_krp_059-bkkkrnewl547}
   back: []
-hash: sha256:727bab2c0a8f0e2182343a555263aa9d3be75f9b98715c183b545595cd435d86
+hash: sha256:5a5626e5a1783d88b3ccbb364a46be098e88682c8550efc36736c1d1e8c9cc63

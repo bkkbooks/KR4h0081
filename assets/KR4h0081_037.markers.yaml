@@ -882,6 +882,7 @@ markers:
   - {type: substitution, offset: 2458, original: 㫖, replacement: 旨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-0003}}
   - {type: punctuation, offset: 2460, content: (, id: KR4h0081_krp_037-bkkpn1}
   - {type: substitution, offset: 2460, original: 温, replacement: 溫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20795}}
+  - {type: voice, offset: 2460, length: 10, name: note, id: n1}
   - {type: punctuation, offset: 2465, content: /, id: KR4h0081_krp_037-bkkpn2}
   - {type: variant, offset: 2468, length: 1, content: 孝, SBCK: 􅍿}
   - {type: punctuation, offset: 2470, content: ), id: KR4h0081_krp_037-bkkpn3}
@@ -1010,6 +1011,7 @@ markers:
   - {type: variant, offset: 2757, length: 1, content: 熱, SBCK: 􅀬}
   - {type: variant, offset: 2762, length: 1, content: 增, WYG: 増}
   - {type: punctuation, offset: 2766, content: (, id: KR4h0081_krp_037-bkkpn4}
+  - {type: voice, offset: 2766, length: 26, name: note, id: n2}
   - {type: variant, offset: 2768, length: 1, content: 沉, WYG: 沈}
   - {type: punctuation, offset: 2773, content: /, id: KR4h0081_krp_037-bkkpn5}
   - {type: substitution, offset: 2773, original: 温, replacement: 溫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20795}}
@@ -2745,4 +2747,4 @@ markers:
 
       ', id: KR4h0081_krp_037-bkkkrnewl445}
   back: []
-hash: sha256:68de20d2ef3d2fa354f9fde644f14cf4e94b63869517c460666eabcbaff0b31d
+hash: sha256:2321fef77458e53a3578bbe24f2525122a87066c4a225c5fa440bf83e7884d55

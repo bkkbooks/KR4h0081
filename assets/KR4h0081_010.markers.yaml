@@ -118,6 +118,7 @@ markers:
   - {type: punctuation, offset: 219, content: (, id: KR4h0081_krp_010-bkkpn1}
   - {type: variant, offset: 219, length: 1, content: 𥙿, SBCK: 􅁉}
   - {type: variant, offset: 219, length: 4, content: 𥙿宗廟諱, WYG: 珍戩}
+  - {type: voice, offset: 219, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 221, content: /, id: KR4h0081_krp_010-bkkpn2}
   - {type: punctuation, offset: 223, content: ), id: KR4h0081_krp_010-bkkpn3}
   - {type: 'kr:newline', offset: 225, content: '
@@ -1279,6 +1280,7 @@ markers:
   - {type: line-break, offset: 2987, content: '', id: KR4h0081_SBCK_010-10a03}
   - {type: punctuation, offset: 2990, content: (, id: KR4h0081_krp_010-bkkpn4}
   - {type: variant, offset: 2990, length: 4, content: 仁廟御名, WYG: 阿裕爾巴里巴特喇}
+  - {type: voice, offset: 2990, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 2992, content: /, id: KR4h0081_krp_010-bkkpn5}
   - {type: punctuation, offset: 2994, content: ), id: KR4h0081_krp_010-bkkpn6}
   - {type: substitution, offset: 2994, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20773}}
@@ -1870,4 +1872,4 @@ markers:
 
       ', id: KR4h0081_krp_010-bkkkrnewl290}
   back: []
-hash: sha256:82e694f8b41ac038c52960a073e5b7fa3c81c617e163ddd255d70c1f635b4027
+hash: sha256:de08d7c6230585c3d102078383cdb373131e9e5e600b6ef4ff649978ccdec7e5
